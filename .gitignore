@@ -7,6 +7,8 @@ __pycache__/
 
 # OS junk
 .DS_Store
+# iCloud sync-conflict copies ("coordinator 2.py", "CLAUDE 3.md")
+* [0-9].*
 
 # Test / lint caches
 .pytest_cache/
